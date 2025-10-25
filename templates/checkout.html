@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Place Your Order | Breada Specialla</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='checkout.css') }} ">
+
+</head>
+<body>
+
+  <header>
+    Place Your Order
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+    <h2>Delivery Details</h2>
+
+    <form id="orderForm">
+      <label for="name">Full Name *</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email *</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Phone Number *</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="address">Delivery Address *</label>
+      <textarea id="address" name="address" rows="3" required></textarea>
+
+      <label for="city">City *</label>
+      <input type="text" id="city" name="city" required>
+
+      <label for="postal">Postal Code *</label>
+      <input type="text" id="postal" name="postal" required>
+
+      <label for="delivery-date">Preferred Delivery Date *</label>
+      <input type="date" id="delivery-date" name="delivery-date" required>
+
+      <label for="payment">Payment Method *</label>
+      <select id="payment" name="payment" required>
+        <option value="">Select one</option>
+        <option value="cod">Cash on Delivery</option>
+        <option value="gcash">GCash</option>
+        <option value="card">Credit/Debit Card</option>
+      </select>
+
+      <button type="submit" class="btn">Submit Order</button>
+    </form>
+
+    <div id="order-confirmation" class="order-confirmation">
+      Your order has been successfully placed! Thank you for your purchase.
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Breada Specialla. All Rights Reserved.
+  </footer>
+
+<script src="{{ url_for('static', filename='js/checkout.js') }}" defer></script>
+
+</body>
+</html>
